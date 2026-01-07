@@ -1,1 +1,1 @@
-Wrankgram.Wiki:Yesterday'sToday's.Reality
+Wrankgram.Wiki/Yesterday'sToday's.Reality
